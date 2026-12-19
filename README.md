@@ -1,5 +1,7 @@
 # Control Gastos
 
+## web principal: https://controlgastoscapb.netlify.app/
+
 imagen de la app (Principal)
 
 ![alt text](gastosReact.png)
